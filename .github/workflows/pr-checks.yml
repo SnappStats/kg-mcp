@@ -8,7 +8,7 @@ on:
 jobs:
   mcp:
     name: Test
-    runs-on: ubuntu-latest
+    runs-on: gke-x86-2-microvm
 
     steps:
       - name: Checkout
